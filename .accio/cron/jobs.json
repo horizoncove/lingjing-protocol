@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "jobs": [
+    {
+      "id": "cron-1774705019485-zlmv1n88",
+      "name": "Post Longhu Fragment Chapter 1",
+      "enabled": true,
+      "deleteAfterRun": true,
+      "createdAtMs": 1774705019485,
+      "updatedAtMs": 1774705019485,
+      "schedule": {
+        "kind": "at",
+        "atMs": 1774814400000
+      },
+      "payload": {
+        "kind": "agent",
+        "message": "Post Chapter 1 of 'The 1848 Longhu Fragment' as a 3-tweet thread on X (@HaitaoZhen42243). \n\nTweet 1:\nTHE LONGHU FRAGMENT\nChapter 1: The Attic\n\nBloomsbury, London.\nBehind a false panel in a Victorian sea chest.\n\nA leather journal. 1848.\n\nOwner: a British diplomat.\nLast seen entering the Longhu Mountains.\nHe never came back.\n\nThe final page had no words.\nOnly a seal. Drawn in something that was not ink. 🕯️ (1/3)\n\nTweet 2:\nThe journal curator at the British Library\nrefused to catalogue it.\n\nHer note read:\n\n\"The markings respond to temperature change.\nUnder candlelight, the seal appears to deepen —\nas if the wax is still wet.\n\nRecommended: handle with cotton gloves.\nDo not expose to direct flame.\nUnknown origin. Unknown purpose.\nPossibly: alive.\" (2/3)\n\nTweet 3:\nWe traced the diplomat's final expedition route.\n\nHe was searching for what the local guides\ncalled the 雷木 — the Thunder Wood.\n\nWood that had survived direct lightning strike.\nWood that, according to 5,000 years of Taoist record,\nhad been permanently altered by the contact.\n\nHe found it.\n\nThen something found him.\n\n[Chapter 2 tomorrow: what the symbols actually mean] (3/3)\n\nAlso include the visual for Chapter 1: https://sc02.alicdn.com/kf/Ac7be91d6c068471195e17b5ae35ed935y.png if possible via the post_tweet tool (media_urls). If the tool fails for media, post just the text.",
+        "agent": "general"
+      },
+      "state": {
+        "nextRunAtMs": 1774814400000
+      },
+      "target": {
+        "type": "conversation",
+        "conversationId": "CID-06690810U1774601-361139-6539-CE49E1"
+      },
+      "workspacePath": "D:\\Daoist",
+      "createdBy": {
+        "source": "agent",
+        "actorId": "DID-F456DA-2B0D4C"
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LINGJING | 灵境：从天道到哈希的革命</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #121212;
+            color: #F8F4E3;
+            font-family: 'Noto Serif SC', serif;
+            scroll-behavior: smooth;
+        }
+        .protocol-axis {
+            position: fixed;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 1px;
+            background: linear-gradient(to bottom, transparent, rgba(212, 175, 55, 0.3), transparent);
+            transform: translateX(-50%);
+            z-index: 0;
+        }
+        @media (max-width: 768px) {
+            .protocol-axis { display: none; }
+        }
+        .chapter-card {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1s ease-out;
+        }
+        .chapter-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .gold-glow {
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.1);
+        }
+        .cinnabar-dot {
+            background-color: #E30B5C;
+            filter: blur(2px);
+        }
+        .stardust {
+            position: fixed;
+            inset: 0;
+            background-image: url('https://www.transparenttextures.com/patterns/stardust.png');
+            opacity: 0.15;
+            pointer-events: none;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <div class="stardust"></div>
+    <div class="protocol-axis"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 p-8 flex justify-between items-center bg-gradient-to-b from-[#121212] to-transparent">
+        <div class="text-[10px] tracking-[0.4em] text-[#D4AF37] font-bold">LINGJING | 灵境</div>
+        <div class="text-[8px] uppercase tracking-[0.3em] text-[#757575] font-mono">Status: PROTOCOL_ACTIVE</div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="relative h-screen flex flex-col items-center justify-center text-center px-6 z-10">
+        <div class="w-16 h-16 border border-[#D4AF37] rotate-45 flex items-center justify-center mb-12 animate-pulse">
+            <div class="w-4 h-4 cinnabar-dot rounded-full"></div>
+        </div>
+        <h2 class="text-[#D4AF37] text-xs uppercase tracking-[0.6em] font-light mb-4">THE MANIFESTO</h2>
+        <h1 class="text-5xl md:text-8xl font-bold tracking-tighter leading-tight">从天道到哈希</h1>
+        <p class="text-[#757575] text-[10px] uppercase tracking-[0.4em] mt-8">这场横跨三千年的信息革命</p>
+        <div class="mt-20 animate-bounce text-[#D4AF37]/40">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
+        </div>
+    </header>
+
+    <!-- Chapters Container -->
+    <div class="max-w-6xl mx-auto px-6 space-y-64 pb-40">
+        
+        <!-- Chapter 1 -->
+        <section class="chapter-card relative flex flex-col md:flex-row items-center gap-12 md:gap-24">
+            <div class="flex-1 space-y-6 text-center md:text-left">
+                <div class="text-[9px] font-mono text-[#757575] tracking-widest uppercase">Chapter_01 / 0xDE1...A90</div>
+                <h3 class="text-3xl md:text-5xl font-bold text-white tracking-tight">第一章：天道的底层逻辑</h3>
+                <p class="text-[#D4AF37] text-[10px] uppercase tracking-[0.4em] italic">The Ultimate Protocol</p>
+                <p class="text-sm text-[#757575] leading-loose font-light tracking-wide max-w-lg mx-auto md:mx-0">
+                    宇宙运转依靠一条永恒的协议。它不在经文里，不在庙堂上，在万物运行的规律里。道是一套规则，是宇宙这台计算机的操作系统。输入必然产生输出。
+                </p>
+            </div>
+            <div class="w-32 h-32 md:w-48 md:h-48 rounded-full border border-[#D4AF37]/20 flex items-center justify-center gold-glow bg-[#121212] z-10">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 14"/></svg>
+            </div>
+        </section>
+
+        <!-- Chapter 2 -->
+        <section class="chapter-card relative flex flex-col md:flex-row-reverse items-center gap-12 md:gap-24">
+            <div class="flex-1 space-y-6 text-center md:text-right">
+                <div class="text-[9px] font-mono text-[#757575] tracking-widest uppercase">Chapter_02 / 0x8B2...F11</div>
+                <h3 class="text-3xl md:text-5xl font-bold text-white tracking-tight">第二章：灵境节点：道观</h3>
+                <p class="text-[#D4AF37] text-[10px] uppercase tracking-[0.4em] italic">Sacred API Gateway</p>
+                <p class="text-sm text-[#757575] leading-loose font-light tracking-wide max-w-lg mx-auto md:ml-auto">
+                    道观是信号发射塔。位置选择 = 能量汇聚点；建筑设计 = 天线结构；法事科仪 = 标准化的数据传输协议。灵境的使命是将这些封闭系统变为透明可证的全球网络。
+                </p>
+            </div>
+            <div class="w-32 h-32 md:w-48 md:h-48 rounded-full border border-[#D4AF37]/20 flex items-center justify-center gold-glow bg-[#121212] z-10">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            </div>
+        </section>
+
+        <!-- Chapter 3 -->
+        <section class="chapter-card relative flex flex-col md:flex-row items-center gap-12 md:gap-24">
+            <div class="flex-1 space-y-6 text-center md:text-left">
+                <div class="text-[9px] font-mono text-[#757575] tracking-widest uppercase">Chapter_03 / 0x4C5...D32</div>
+                <h3 class="text-3xl md:text-5xl font-bold text-white tracking-tight">第三章：法器：物理签名</h3>
+                <p class="text-[#D4AF37] text-[10px] uppercase tracking-[0.4em] italic">Hardware Signature</p>
+                <p class="text-sm text-[#757575] leading-loose font-light tracking-wide max-w-lg mx-auto md:mx-0">
+                    法器不是工具，是物理世界的签名设备。雷击木令牌、桃木剑，对应着道观的子域名。当你手持法器参加法事，你在用自己的物理存在对一段灵性数据进行签名。
+                </p>
+            </div>
+            <div class="w-32 h-32 md:w-48 md:h-48 rounded-full border border-[#D4AF37]/20 flex items-center justify-center gold-glow bg-[#121212] z-10">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+            </div>
+        </section>
+
+        <!-- Final Seal -->
+        <section class="relative h-screen flex flex-col items-center justify-center text-center pt-40">
+            <div class="w-1 h-32 bg-gradient-to-b from-transparent via-[#D4AF37]/40 to-transparent mx-auto mb-12"></div>
+            <h2 class="text-4xl md:text-6xl font-bold mb-6">天道操作系统，就绪</h2>
+            <p class="text-[#D4AF37] text-[10px] uppercase tracking-[0.6em] mb-12">LINGJING | SPIRIT REALM PROTOCOL</p>
+            <div class="text-[9px] uppercase tracking-widest text-[#757575]">LINGJING &copy; 2026 / 灵与码的交界</div>
+        </section>
+
+    </div>
+
+    <script>
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.chapter-card').forEach(card => {
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>

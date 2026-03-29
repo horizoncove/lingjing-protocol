@@ -1,0 +1,35 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/naming/index",
+    "pages/verify/index"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#121212",
+    "navigationBarTitleText": "LINGJING | 灵境",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#121212"
+  },
+  "tabBar": {
+    "color": "#757575",
+    "selectedColor": "#D4AF37",
+    "backgroundColor": "#121212",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "The Void",
+        "iconPath": "static/void-off.png",
+        "selectedIconPath": "static/void-on.png"
+      },
+      {
+        "pagePath": "pages/naming/index",
+        "text": "Naming",
+        "iconPath": "static/name-off.png",
+        "selectedIconPath": "static/name-on.png"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}

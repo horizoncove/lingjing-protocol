@@ -1,0 +1,16 @@
+<!-- index.wxml -->
+<view class="container">
+  <view class="hero">
+    <view class="void-circle"></view>
+    <view class="brand-section">
+      <view class="title-gold">LINGJING | 灵境</view>
+      <view class="slogan">Where Spirit Meets Code</view>
+    </view>
+  </view>
+
+  <view class="footer">
+    <button class="btn-cinnabar" bindtap="goToAltar">Enter The Portal 进入灵境</button>
+    <view class="spacer"></view>
+    <button class="btn-outline" bindtap="goToNaming">Receive Spiritual Name 灵境起名</button>
+  </view>
+</view>
